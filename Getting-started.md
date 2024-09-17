@@ -1,5 +1,3 @@
-## Getting started
-
 ### What is Vue Form Generator?
 Vue Form Generator (or `vue3-form-generator`) is a Vue3 schema-based form generator component, based on the Vue 2 library [`vue-form-generator`](https://github.com/vue-generators/vue-form-generator/). It generates the html and components based on the schema provided, when a value changes, that change will immediately be reflected inside the model of that schema.
 <br><br>
